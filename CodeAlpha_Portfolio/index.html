@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="S.A.SUHEL | Portfolio - A modern, dark futuristic portfolio of S.A.SUHEL, a Frontend Developer and Computer Science (AI & ML) student showcasing responsive designs, IoT systems, and trading applications.">
+    <title>S.A.SUHEL | Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Animated Blobs -->
+    <div class="blob-container">
+        <div class="blob blob-purple"></div>
+        <div class="blob blob-cyan"></div>
+        <div class="blob blob-pink"></div>
+    </div>
+
+    <!-- Floating Social Sidebar -->
+    <aside class="social-sidebar">
+        <div class="social-line"></div>
+        <a href="https://github.com/shaiksuhel5555-arch" target="_blank" aria-label="GitHub" class="social-link-item">
+            <i class="fab fa-github"></i>
+        </a>
+        <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn" class="social-link-item">
+            <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="https://instagram.com" target="_blank" aria-label="Instagram" class="social-link-item">
+            <i class="fab fa-instagram"></i>
+        </a>
+    </aside>
+
+    <!-- Navigation Header -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-brand">
+                <span class="brand-bracket">&lt;</span>
+                <span class="brand-name">SUHEL</span>
+                <span class="brand-dot">.AI</span>
+                <span class="brand-bracket">/&gt;</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="javascript:void(0);" class="resume-btn-mobile glow-btn">
+                    <span>Resume</span> <i class="fas fa-arrow-down-long"></i>
+                </a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="javascript:void(0);" class="resume-btn glow-btn">
+                    <span>Resume</span> <i class="fas fa-arrow-down-long"></i>
+                </a>
+                <button class="hamburger-menu" id="hamburger-btn" aria-label="Toggle Navigation">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="section-container hero-grid">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="badge-dot"></span>
+                        <span class="badge-text">Available for Projects & Internships</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="gradient-text name-glow">S.A.SUHEL</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        I am a <span class="typewriter-text" id="typewriter"></span><span class="cursor">|</span>
+                    </h2>
+                    <p class="hero-desc">
+                        Motivated Computer Science (AI & ML) student with strong interest in Artificial Intelligence, Computer Vision, Cybersecurity, and modern web development. Passionate about building responsive, user-friendly applications while continuously learning new technologies.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary glow-effect">
+                            <span>Explore Projects</span> <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-outline">
+                            <span>Let's Connect</span> <i class="fas fa-paper-plane"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero-visual">
+                    <div class="visual-wrapper">
+                        <!-- Futuristic Holographic Widget -->
+                        <div class="hologram-card glass-card">
+                            <div class="hologram-glow"></div>
+                            <div class="hologram-header">
+                                <span class="h-dot"></span>
+                                <span class="h-dot"></span>
+                                <span class="h-dot"></span>
+                                <span class="h-title">core_module.py</span>
+                            </div>
+                            <div class="hologram-body">
+                                <pre><code><span class="code-kw">import</span> tensorflow <span class="code-kw">as</span> tf
+
+developer = {
+  <span class="code-str">"name"</span>: <span class="code-str">"S.A.SUHEL"</span>,
+  <span class="code-str">"focus"</span>: <span class="code-str">"AI / ML & Web Dev"</span>,
+  <span class="code-str">"college"</span>: <span class="code-str">"Kalasalingam Univ"</span>,
+  <span class="code-str">"specialties"</span>: [
+    <span class="code-str">"Computer Vision"</span>,
+    <span class="code-str">"Cybersecurity"</span>,
+    <span class="code-str">"IoT Integration"</span>
+  ],
+  <span class="code-str">"status"</span>: <span class="code-str">"Internship-Ready"</span>
+}
+
+<span class="code-kw">print</span>(<span class="code-str">"🚀 Core model initiated."</span>)</code></pre>
+                            </div>
+                            <div class="hologram-orbit">
+                                <div class="orbit-ring ring-1"></div>
+                                <div class="orbit-ring ring-2"></div>
+                                <div class="orbit-dot"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <a href="#about" class="scroll-indicator" aria-label="Scroll Down">
+                <span class="mouse-scroll">
+                    <span class="mouse-wheel"></span>
+                </span>
+                <span class="scroll-text">Scroll Down</span>
+            </a>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title gradient-text">About Me</h2>
+                    <p class="section-subtitle">Decoding the developer and AI specialist</p>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-visual">
+                        <!-- High Tech Profile Console -->
+                        <div class="console-box glass-card">
+                            <div class="console-header">
+                                <span class="c-dot red"></span>
+                                <span class="c-dot yellow"></span>
+                                <span class="c-dot green"></span>
+                                <span class="c-title">terminal ~ bash</span>
+                            </div>
+                            <div class="console-body">
+                                <p class="console-line"><span class="c-prompt">suhel@desktop:~$</span> cat biography.txt</p>
+                                <p class="console-text text-highlight">"I bridge the gap between advanced deep learning algorithms and intuitive web interfaces. By combining my background in CSE (AI & ML) with core frontend methodologies, I craft smart web platforms that leverage intelligence to improve human experiences."</p>
+                                <p class="console-line"><span class="c-prompt">suhel@desktop:~$</span> python -m test_neural_network</p>
+                                <p class="console-text"><i class="fas fa-check text-cyan"></i> Computer Vision: <span class="text-cyan">Trained</span></p>
+                                <p class="console-text"><i class="fas fa-check text-cyan"></i> IoT Interfacing: <span class="text-cyan">Operational</span></p>
+                                <p class="console-text"><i class="fas fa-check text-cyan"></i> Modern Frontend: <span class="text-cyan">95% Accuracy</span></p>
+                                <p class="console-line"><span class="c-prompt">suhel@desktop:~$</span> <span class="cursor-blink">_</span></p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-content">
+                        <h3 class="about-heading">AI & ML Engineer / Frontend Architect</h3>
+                        <p class="about-desc">
+                            Hello! I am a passionate Computer Science student specializing in **Artificial Intelligence and Machine Learning**. I focus on designing visual-spatial algorithms, exploring cybersecurity protocols, and writing clean, interactive, and responsive web layouts.
+                        </p>
+                        <p class="about-desc">
+                            Whether creating mobile e-commerce trading pipelines, implementing microcontrollers to capture real-time cardiovascular telemetry, or structuring CSS glassmorphism widgets, I build solutions with high structural integrity and rich premium designs.
+                        </p>
+                        
+                        <!-- Stats Showcase -->
+                        <div class="stats-grid">
+                            <div class="stat-card glass-card">
+                                <div class="stat-icon-wrapper">
+                                    <i class="fas fa-code-branch"></i>
+                                </div>
+                                <h4 class="stat-num">4+ Core</h4>
+                                <p class="stat-label">Major Projects</p>
+                            </div>
+                            <div class="stat-card glass-card">
+                                <div class="stat-icon-wrapper">
+                                    <i class="fas fa-brain"></i>
+                                </div>
+                                <h4 class="stat-num">AI & ML</h4>
+                                <p class="stat-label">Academic Specialization</p>
+                            </div>
+                            <div class="stat-card glass-card">
+                                <div class="stat-icon-wrapper">
+                                    <i class="fas fa-award"></i>
+                                </div>
+                                <h4 class="stat-num">NPTEL</h4>
+                                <p class="stat-label">Certified Student</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Achievements Section -->
+        <section id="education" class="education-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title gradient-text">My Journey</h2>
+                    <p class="section-subtitle">Education, milestones, and professional credentials</p>
+                </div>
+
+                <div class="education-grid">
+                    <!-- Academic Card -->
+                    <div class="edu-card glass-card">
+                        <div class="card-glow"></div>
+                        <div class="edu-header">
+                            <div class="edu-icon"><i class="fas fa-university"></i></div>
+                            <div class="edu-meta">
+                                <span class="edu-duration">2023 - 2027</span>
+                                <h3 class="edu-title">B.Tech in Computer Science & Engineering (AI & ML)</h3>
+                                <h4 class="edu-school">Kalasalingam Academy of Research and Education</h4>
+                            </div>
+                        </div>
+                        <div class="edu-body">
+                            <p class="edu-desc">
+                                Pursuing an intensive B.Tech curriculum focusing on algorithms, neural networks, machine learning models, cybersecurity safeguards, and web engineering practices.
+                            </p>
+                            <div class="edu-badge-row">
+                                <span class="edu-grade-badge">
+                                    <i class="fas fa-star text-yellow"></i> <strong>CGPA: 6.61</strong>
+                                </span>
+                                <span class="edu-tag">AI & ML Specialization</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Achievements & Certifications -->
+                    <div class="cert-grid">
+                        <div class="cert-card glass-card">
+                            <div class="cert-icon-box">
+                                <i class="fas fa-certificate"></i>
+                            </div>
+                            <div class="cert-content">
+                                <h3 class="cert-title">NPTEL Certifications</h3>
+                                <p class="cert-desc">Successfully completed and earned certifications in advanced computer science courses through the National Programme on Technology Enhanced Learning.</p>
+                            </div>
+                        </div>
+
+                        <div class="cert-card glass-card">
+                            <div class="cert-icon-box">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <div class="cert-content">
+                                <h3 class="cert-title">Hackathon Participations</h3>
+                                <p class="cert-desc">Actively competed in coding and hardware hackathons, designing end-to-end prototypes under constrained time bounds.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title gradient-text">My Toolkit</h2>
+                    <p class="section-subtitle">Technologies, frameworks, and tools in my tech stack</p>
+                </div>
+                
+                <div class="skills-grid">
+                    <!-- HTML5 Card -->
+                    <div class="skill-card glass-card" style="--skill-color: #ff5722;">
+                        <div class="skill-icon"><i class="fab fa-html5"></i></div>
+                        <h3 class="skill-name">HTML</h3>
+                        <div class="skill-bar-container"><div class="skill-progress-bar" style="width: 95%;"></div></div>
+                        <span class="skill-percent">95%</span>
+                    </div>
+
+                    <!-- CSS3 Card -->
+                    <div class="skill-card glass-card" style="--skill-color: #2196f3;">
+                        <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+                        <h3 class="skill-name">CSS</h3>
+                        <div class="skill-bar-container"><div class="skill-progress-bar" style="width: 90%;"></div></div>
+                        <span class="skill-percent">90%</span>
+                    </div>
+
+                    <!-- JavaScript Card -->
+                    <div class="skill-card glass-card" style="--skill-color: #ffeb3b;">
+                        <div class="skill-icon"><i class="fab fa-js"></i></div>
+                        <h3 class="skill-name">JavaScript</h3>
+                        <div class="skill-bar-container"><div class="skill-progress-bar" style="width: 85%;"></div></div>
+                        <span class="skill-percent">85%</span>
+                    </div>
+
+                    <!-- Python Card -->
+                    <div class="skill-card glass-card" style="--skill-color: #3776ab;">
+                        <div class="skill-icon"><i class="fab fa-python"></i></div>
+                        <h3 class="skill-name">Python</h3>
+                        <div class="skill-bar-container"><div class="skill-progress-bar" style="width: 80%;"></div></div>
+                        <span class="skill-percent">80%</span>
+                    </div>
+
+                    <!-- C Card -->
+                    <div class="skill-card glass-card" style="--skill-color: #607d8b;">
+                        <div class="skill-icon"><i class="fas fa-code"></i></div>
+                        <h3 class="skill-name">C</h3>
+                        <div class="skill-bar-container"><div class="skill-progress-bar" style="width: 75%;"></div></div>
+                        <span class="skill-percent">75%</span>
+                    </div>
+
+                    <!-- GitHub Card -->
+                    <div class="skill-card glass-card" style="--skill-color: #9c27b0;">
+                        <div class="skill-icon"><i class="fab fa-github"></i></div>
+                        <h3 class="skill-name">GitHub</h3>
+                        <div class="skill-bar-container"><div class="skill-progress-bar" style="width: 85%;"></div></div>
+                        <span class="skill-percent">85%</span>
+                    </div>
+
+                    <!-- VS Code Card -->
+                    <div class="skill-card glass-card" style="--skill-color: #007acc;">
+                        <div class="skill-icon"><i class="fas fa-laptop-code"></i></div>
+                        <h3 class="skill-name">VS Code</h3>
+                        <div class="skill-bar-container"><div class="skill-progress-bar" style="width: 90%;"></div></div>
+                        <span class="skill-percent">90%</span>
+                    </div>
+
+                    <!-- Responsive Design Card -->
+                    <div class="skill-card glass-card" style="--skill-color: #00bcd4;">
+                        <div class="skill-icon"><i class="fas fa-mobile-alt"></i></div>
+                        <h3 class="skill-name">Responsive Web Design</h3>
+                        <div class="skill-bar-container"><div class="skill-progress-bar" style="width: 95%;"></div></div>
+                        <span class="skill-percent">95%</span>
+                    </div>
+
+                    <!-- Node.js Card -->
+                    <div class="skill-card glass-card" style="--skill-color: #68a063;">
+                        <div class="skill-icon"><i class="fab fa-node-js"></i></div>
+                        <h3 class="skill-name">Node.js</h3>
+                        <div class="skill-bar-container"><div class="skill-progress-bar" style="width: 70%;"></div></div>
+                        <span class="skill-percent">70%</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Showcase Section -->
+        <section id="projects" class="projects-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title gradient-text">Featured Projects</h2>
+                    <p class="section-subtitle">Real-world e-commerce, IoT prototypes, and interactive tools</p>
+                </div>
+                
+                <!-- Project Filters -->
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="js">Software & JS</button>
+                    <button class="filter-btn" data-filter="mobile-iot">Mobile & IoT</button>
+                </div>
+                
+                <div class="projects-grid" id="projects-grid">
+                    <!-- Project 1: CodeAlpha Calculator -->
+                    <article class="project-card glass-card" data-category="js">
+                        <div class="project-preview">
+                            <div class="calculator-mini-ui">
+                                <div class="calc-top">
+                                    <span class="calc-indicator">DEG</span>
+                                    <div class="calc-screen">1,240.50</div>
+                                </div>
+                                <div class="calc-keys">
+                                    <span class="calc-key op">C</span>
+                                    <span class="calc-key op">/</span>
+                                    <span class="calc-key op">*</span>
+                                    <span class="calc-key op">-</span>
+                                    <span class="calc-key">7</span>
+                                    <span class="calc-key">8</span>
+                                    <span class="calc-key">9</span>
+                                    <span class="calc-key op-plus">+</span>
+                                    <span class="calc-key">4</span>
+                                    <span class="calc-key">5</span>
+                                    <span class="calc-key">6</span>
+                                    <span class="calc-key eq">=</span>
+                                    <span class="calc-key">1</span>
+                                    <span class="calc-key">2</span>
+                                    <span class="calc-key">3</span>
+                                    <span class="calc-key zero">0</span>
+                                    <span class="calc-key">.</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="project-tag">HTML</span>
+                                <span class="project-tag">CSS</span>
+                                <span class="project-tag">JavaScript</span>
+                            </div>
+                            <h3 class="project-title">CodeAlpha Calculator</h3>
+                            <p class="project-desc">
+                                Modern responsive calculator built using HTML, CSS, and JavaScript with keyboard support, glassmorphism UI, and responsive design.
+                            </p>
+                            <div class="project-links">
+                                <a href="https://github.com/shaiksuhel5555-arch" target="_blank" class="project-link-btn" aria-label="View Source Code">
+                                    <i class="fab fa-github"></i> <span>Source Code</span>
+                                </a>
+                                <a href="#" class="project-link-btn active-link" aria-label="View Live Demo">
+                                    <i class="fas fa-external-link-alt"></i> <span>Live Demo</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: AgriTrade Mobile Application -->
+                    <article class="project-card glass-card" data-category="mobile-iot">
+                        <div class="project-preview">
+                            <div class="phone-mini-ui">
+                                <div class="phone-speaker"></div>
+                                <div class="phone-screen">
+                                    <div class="phone-nav">
+                                        <i class="fas fa-seedling text-green"></i>
+                                        <span class="phone-title">AgriTrade</span>
+                                        <i class="fas fa-shopping-basket text-green"></i>
+                                    </div>
+                                    <div class="phone-content-grid">
+                                        <div class="phone-item-card">
+                                            <div class="item-img wheat"></div>
+                                            <span class="item-name">Wheat Block</span>
+                                            <span class="item-price">$120/ton</span>
+                                        </div>
+                                        <div class="phone-item-card">
+                                            <div class="item-img corn"></div>
+                                            <span class="item-name">Maize Grains</span>
+                                            <span class="item-price">$145/ton</span>
+                                        </div>
+                                    </div>
+                                    <div class="phone-auth-badge">
+                                        <i class="fas fa-shield-alt text-cyan"></i>
+                                        <span>Twilio OTP Active</span>
+                                    </div>
+                                </div>
+                                <div class="phone-home-btn"></div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="project-tag">Flutter</span>
+                                <span class="project-tag">Firebase</span>
+                                <span class="project-tag">Twilio API</span>
+                            </div>
+                            <h3 class="project-title">AgriTrade App</h3>
+                            <p class="project-desc">
+                                Flutter-based agricultural e-trading mobile application connecting farmers directly with retailers, complete with secure Firebase login and Twilio OTP SMS authentication.
+                            </p>
+                            <div class="project-links">
+                                <a href="https://github.com/shaiksuhel5555-arch" target="_blank" class="project-link-btn" aria-label="View Source Code">
+                                    <i class="fab fa-github"></i> <span>Source Code</span>
+                                </a>
+                                <a href="#" class="project-link-btn active-link" aria-label="View Live Demo">
+                                    <i class="fas fa-external-link-alt"></i> <span>View Design</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3: IoT-Based Heartbeat Monitoring System -->
+                    <article class="project-card glass-card" data-category="mobile-iot">
+                        <div class="project-preview">
+                            <div class="heart-mini-ui">
+                                <div class="heart-pulse-header">
+                                    <span class="live-tag"><span class="live-dot"></span> LIVE SENSOR</span>
+                                    <span class="pulse-rate"><i class="fas fa-heartbeat text-pink animate-pulse"></i> 78 BPM</span>
+                                </div>
+                                <div class="ecg-graph-box">
+                                    <svg viewBox="0 0 160 60" class="ecg-svg">
+                                        <path d="M0,30 L30,30 L38,15 L45,45 L50,20 L55,30 L80,30 L88,5 L95,55 L100,18 L105,30 L160,30" fill="none" stroke="#ec4899" stroke-width="2" class="ecg-path"></path>
+                                    </svg>
+                                </div>
+                                <div class="sensor-info-row">
+                                    <span>ESP32 Node MCU</span>
+                                    <span class="status-ok">CARDIO OK</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="project-tag">ESP8266/ESP32</span>
+                                <span class="project-tag">Pulse Sensor</span>
+                                <span class="project-tag">IoT Health</span>
+                            </div>
+                            <h3 class="project-title">IoT Heartbeat Monitor</h3>
+                            <p class="project-desc">
+                                Real-time IoT cardiac monitoring system designed using ESP8266/ESP32 microcontrollers and pulse sensors, broadcasting continuous cardiovascular telemetry for elderly healthcare.
+                            </p>
+                            <div class="project-links">
+                                <a href="https://github.com/shaiksuhel5555-arch" target="_blank" class="project-link-btn" aria-label="View Source Code">
+                                    <i class="fab fa-github"></i> <span>Source Code</span>
+                                </a>
+                                <a href="#" class="project-link-btn active-link" aria-label="View Live Demo">
+                                    <i class="fas fa-external-link-alt"></i> <span>System Schema</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 4: IoT-Based Smart Parking System -->
+                    <article class="project-card glass-card" data-category="mobile-iot">
+                        <div class="project-preview">
+                            <div class="parking-mini-ui">
+                                <div class="parking-header-ui">
+                                    <span>SmartParking Console</span>
+                                    <span class="slots-avail">Avail: 1/4</span>
+                                </div>
+                                <div class="parking-slots-grid">
+                                    <div class="park-slot occupied">
+                                        <span class="slot-id">S1</span>
+                                        <span class="slot-status">FILLED</span>
+                                    </div>
+                                    <div class="park-slot vacant">
+                                        <span class="slot-id">S2</span>
+                                        <span class="slot-status">VACANT</span>
+                                        <div class="sensor-beam"></div>
+                                    </div>
+                                    <div class="park-slot occupied">
+                                        <span class="slot-id">S3</span>
+                                        <span class="slot-status">FILLED</span>
+                                    </div>
+                                    <div class="park-slot occupied">
+                                        <span class="slot-id">S4</span>
+                                        <span class="slot-status">FILLED</span>
+                                    </div>
+                                </div>
+                                <div class="rfid-auth-row">
+                                    <i class="fas fa-id-card text-cyan"></i>
+                                    <span>RFID Reader: ACTIVE</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="project-tag">ESP32 MCU</span>
+                                <span class="project-tag">RFID (RC522)</span>
+                                <span class="project-tag">Ultrasonic Sensors</span>
+                            </div>
+                            <h3 class="project-title">Smart Parking System</h3>
+                            <p class="project-desc">
+                                Smart automotive parking framework using RFID badge validation and ultrasonic distance detectors to check slot occupancy and transmit status metrics to a cloud dashboard.
+                            </p>
+                            <div class="project-links">
+                                <a href="https://github.com/shaiksuhel5555-arch" target="_blank" class="project-link-btn" aria-label="View Source Code">
+                                    <i class="fab fa-github"></i> <span>Source Code</span>
+                                </a>
+                                <a href="#" class="project-link-btn active-link" aria-label="View Live Demo">
+                                    <i class="fas fa-external-link-alt"></i> <span>Hardware Demo</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title gradient-text">Get In Touch</h2>
+                    <p class="section-subtitle">Let's discuss internship opportunities, projects, or technical collaborations</p>
+                </div>
+                
+                <div class="contact-grid">
+                    <!-- Contact Cards -->
+                    <div class="contact-info">
+                        <h3 class="info-heading">Communication Core</h3>
+                        <p class="info-desc">I am eager to contribute my technical skills in Frontend Development, AI & ML engineering, and IoT architecture to innovative teams. Reach out directly!</p>
+                        
+                        <div class="info-details">
+                            <div class="info-card glass-card">
+                                <div class="info-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="info-text">
+                                    <span class="info-label">Email</span>
+                                    <a href="mailto:shaiksuhel5555@gmail.com" class="info-value">shaiksuhel5555@gmail.com</a>
+                                </div>
+                            </div>
+
+                            <div class="info-card glass-card">
+                                <div class="info-icon">
+                                    <i class="fas fa-phone-alt"></i>
+                                </div>
+                                <div class="info-text">
+                                    <span class="info-label">Phone</span>
+                                    <a href="tel:6300572599" class="info-value">6300572599</a>
+                                </div>
+                            </div>
+
+                            <div class="info-card glass-card">
+                                <div class="info-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="info-text">
+                                    <span class="info-label">Location</span>
+                                    <span class="info-value">Kuppam, Andhra Pradesh, India</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-container glass-card" id="resume">
+                        <div class="form-glow"></div>
+                        <h3 class="form-heading">Send Transmission</h3>
+                        
+                        <!-- Dynamic Success Popup -->
+                        <div class="success-message" id="success-banner">
+                            <i class="fas fa-check-circle"></i>
+                            <div class="success-text">
+                                <h4>Transmission Sent</h4>
+                                <p>Thank you! Your message was sent successfully.</p>
+                            </div>
+                        </div>
+                        
+                        <form id="contact-form" class="contact-form" novalidate>
+                            <div class="form-group">
+                                <input type="text" id="name" class="form-input" placeholder=" " required autocomplete="off">
+                                <label for="name" class="form-label">Full Name</label>
+                                <span class="error-text" id="name-error">Please enter your name</span>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="email" id="email" class="form-input" placeholder=" " required autocomplete="off">
+                                <label for="email" class="form-label">Email Address</label>
+                                <span class="error-text" id="email-error">Please enter a valid email</span>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="text" id="subject" class="form-input" placeholder=" " required autocomplete="off">
+                                <label for="subject" class="form-label">Subject</label>
+                                <span class="error-text" id="subject-error">Please enter a subject</span>
+                            </div>
+
+                            <div class="form-group">
+                                <textarea id="message" class="form-input textarea-input" placeholder=" " required autocomplete="off"></textarea>
+                                <label for="message" class="form-label">Message</label>
+                                <span class="error-text" id="message-error">Please enter your message</span>
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="submit" class="submit-btn glow-effect">
+                                    <span>Send Message</span> <i class="fas fa-paper-plane"></i>
+                                </button>
+                                <a href="javascript:void(0);" id="download-resume-btn" class="resume-download-btn glass-card">
+                                    <i class="fas fa-download"></i> <span>Download Resume</span>
+                                </a>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <a href="#hero" class="footer-logo">
+                <span class="brand-bracket">&lt;</span>
+                <span class="brand-name">SUHEL</span>
+                <span class="brand-bracket">/&gt;</span>
+            </a>
+            
+            <p class="footer-text">Built by S.A.SUHEL</p>
+            
+            <div class="footer-socials">
+                <a href="https://github.com/shaiksuhel5555-arch" target="_blank" aria-label="GitHub" class="footer-social-link">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn" class="footer-social-link">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="https://instagram.com" target="_blank" aria-label="Instagram" class="footer-social-link">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+            
+            <p class="footer-copyright">&copy; 2026 S.A.SUHEL. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top-btn" aria-label="Back to Top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
